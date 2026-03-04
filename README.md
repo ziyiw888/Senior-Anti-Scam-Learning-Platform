@@ -1,11 +1,12 @@
+# Senior Anti-Scam Learning Platform
 
-  # Educational Scam Awareness Website
+An educational website designed to help older adults recognize and respond to common online scams through interactive simulations.
 
-  This is a code bundle for Educational Scam Awareness Website. The original project is available at https://www.figma.com/design/JBGDvxfIEbGCvYSMendLZU/Educational-Scam-Awareness-Website.
+## Features
+- Scam learning modules
+- Interactive scam simulations
+- Feedback after decisions
+- Accessibility-focused design
 
-  ## Running the code
-
-  Run `npm i` to install the dependencies.
-
-  Run `npm run dev` to start the development server.
-  
+## Live Website
+https://ziyiw888.github.io/Senior-Anti-Scam-Learning-Platform/
